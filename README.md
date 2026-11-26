@@ -7,7 +7,8 @@ I will keep on updating it as much as possible, with my learnings and new emergi
 
 Here we go ...
 
-Name of Project:- Brain Tumor Intelligence Platform
+Name of Project:- AI Powered Brain Tumor Segmentation
+
  Self-Supervised Learning for Brain Tumor Segmentation, Explainable AI & Uncertainty Analysis
 
 Problem Statement:- 
@@ -41,6 +42,18 @@ This project aims to develop an AI-based system that analyzes MRI images, predic
 The project explores how Self-Supervised Learning can improve U-Net segmentation performance by learning useful image representations before the segmentation task.
 
 The Brain Tumor Intelligence Platform has been successfully deployed on Streamlit Community Cloud, providing an interactive web-based experience for exploring brain tumor segmentation, Grad-CAM explainability, and uncertainty analysis.
+
+### Source Code Ownership & Project Availability
+
+The complete project source code, trained models, development files, and implementation are maintained by the project owner in a local development environment and a separate private GitHub repository.
+
+This public repository is created to showcase the project's architecture, workflow, screenshots, evaluation results, and technical documentation.
+
+The project has been successfully deployed on Streamlit Community Cloud. The live deployment demonstrates the working application and its implemented features.
+
+**Live Application:** The link is already attached go and check it out. 
+
+The complete implementation is available with the project owner for demonstration and verification purposes, if required.
 
 
 # 2. Key Features
